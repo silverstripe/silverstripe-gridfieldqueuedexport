@@ -6,6 +6,7 @@ if (typeof(ss) === 'undefined' || typeof(ss.i18n) === 'undefined') {
   }
 } else {
   ss.i18n.addDictionary('nl', {
-    "GridFieldQueuedExportButton.DOWNLOADED": "De export is succesvol gedownload."
+    "GridFieldQueuedExportButton.DOWNLOADED": "De export is succesvol gedownload.",
+    "GridFieldQueuedExportButton.LOADING": "Aan het laden..."
 });
 }

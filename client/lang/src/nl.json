@@ -1,3 +1,4 @@
 {
-    "GridFieldQueuedExportButton.DOWNLOADED": "De export is succesvol gedownload."
+    "GridFieldQueuedExportButton.DOWNLOADED": "De export is succesvol gedownload.",
+    "GridFieldQueuedExportButton.LOADING": "Aan het laden..."
 }
